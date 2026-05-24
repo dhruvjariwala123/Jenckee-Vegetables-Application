@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "256331265432",
+    "project_id": "jenckee-vegetables-first-app",
+    "storage_bucket": "jenckee-vegetables-first-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:256331265432:android:e9e101774e644f82a4a7ed",
+        "android_client_info": {
+          "package_name": "com.jenckee.vegetables.first.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoaGmSiqzxeNuE-e_MuY4Z9-II9r0ntnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
